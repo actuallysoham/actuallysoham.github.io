@@ -10,8 +10,8 @@
     - "Jiayuan Yan"
     - "Sruti Banerjee"
     - "Martin Saveski"
-  venue: "arXiv"
-  year: 2026
+  venue: "AAAI ICWSM"
+  year: 2027
   thumbnail: "/assets/images/papers/collab_notes.png"
   links:
     abstract: "https://arxiv.org/abs/2606.30905"
@@ -181,7 +181,7 @@
 
 - title: "Networks and Influencers in Online Propaganda Events: A Comparative Study of Three Cases in India"
   type: "paper"
-  selected: true
+  selected: false
   authors:
     - "Anirban Sen"
     - "Soham De"
@@ -196,7 +196,7 @@
 
 - title: "On the Influence and Political Leaning of Overlap between Propaganda Communities"
   type: "paper"
-  selected: true
+  selected: false
   authors:
     - "Anirban Sen"
     - "Somyasis Gun"

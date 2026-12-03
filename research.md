@@ -5,22 +5,7 @@ title: Research
 
 ## Research
 
- My current research interests are broadly within <a href="https://www.science.org/doi/10.1126/science.1167742">Computational Social Science</a>, and span several topics including <a href="https://dl.acm.org/doi/10.5555/3692070.3693952">pluralistic alignment</a>, <a href="https://arxiv.org/pdf/1606.06565">scalable oversight</a> and algorithms with <a href="https://humancompatible.ai/news/2024/01/18/the-prosocial-ranking-challenge-60000-in-prizes-for-better-social-media-algorithms/">pro-social</a> objectives.<br/><br/>
-
- Much of my past research deals with strategic information operations and political influencing in the Global South. This includes studies on rumours, conspiracies and other forms of online influencing, primarily on X (formerly, Twitter).<br/><br/>
-
-
-<p style="font-style: italic; color: #586069; margin-bottom: 30px;">
-    "The work is mysterious and important." — <a href="https://www.imdb.com/title/tt11280740/" style="font-style: normal;">Mark S, Lumon Industries</a>
-</p>
-
-### Ongoing Work
-
-1. <b>Scaling up crowd-sourced context systems (Community Notes) using LLMs:</b>
-    As an extension of the Supernotes paper, I am building a writing assistant that helps Community Note writers write better notes by giving them real-time feedback on the predicted performance of a note. Along with other collaborators, I am also testing out different ways to use LLMs to support note raters on social media discern note quality more efficiently and accurately.<br/><br/> 
-
-2. <b>Algorithmic re-ranking of social media feeds:</b>
-    In 2024, we were one of the three winning interventions in the Prosocial Ranking Challenge, hosted by CHAI, Berkeley -- and our proposed feed re-ranking algorithm was used an one of 5 experimental arms in a four-month long field study across several social media platforms. Currently, we are working on analysing the experimental data, as well as the observational data collected as a part of the experiment to better understand (a) the impact of feed re-ranking algorithms on people and (b) the overall information/engagement environment across these social media platforms during the time of the experiment. 
+ My current research interests are broadly within <a href="https://www.science.org/doi/10.1126/science.1167742">Computational Social Science</a>, and span several domains including <a href="https://dl.acm.org/doi/10.5555/3692070.3693952">pluralistic alignment</a>, <a href="https://arxiv.org/pdf/1606.06565">scalable oversight</a> and algorithms with <a href="https://humancompatible.ai/news/2024/01/18/the-prosocial-ranking-challenge-60000-in-prizes-for-better-social-media-algorithms/">pro-social</a> objectives. In particular, I study how AI can improve social algorithms that mediate human interaction at scale, and design new interaction paradigms and systems that have been deployed in real-world settings.<br/><br/>
 
 ### Published Work
 
