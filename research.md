@@ -29,6 +29,7 @@ Most recent publications on <a href="https://scholar.google.com/citations?user=i
                 <p class="authors">{% include authors.html pub=pub %}</p>
                 <p class="venue"><em>{{ pub.venue }}. {{ pub.year }}</em></p>
                 <div class="pub-links">
+                    {% if pub.links.website %}<a class="pub-website" href="{{ pub.links.website }}">Website</a>{% endif %}
                     {% if pub.links.abstract %}<a href="{{ pub.links.abstract }}">Abstract</a>{% endif %}
                     {% if pub.links.paper %}<a href="{{ pub.links.paper }}">PDF</a>{% endif %}
                     {% if pub.links.code %}<a href="{{ pub.links.code }}">Code</a>{% endif %}
@@ -55,6 +56,7 @@ Most recent publications on <a href="https://scholar.google.com/citations?user=i
                 <p class="authors">{% include authors.html pub=pub %}</p>
                 <p class="venue"><em>{{ pub.venue }}. {{ pub.year }}</em></p>
                 <div class="pub-links">
+                    {% if pub.links.website %}<a class="pub-website" href="{{ pub.links.website }}">Website</a>{% endif %}
                     {% if pub.links.abstract %}<a href="{{ pub.links.abstract }}">Abstract</a>{% endif %}
                     {% if pub.links.paper %}<a href="{{ pub.links.paper }}">PDF</a>{% endif %}
                     {% if pub.links.code %}<a href="{{ pub.links.code }}">Code</a>{% endif %}

@@ -1,0 +1,10 @@
+{%- comment -%}
+  Inline citation with a "+" that previews the paper's project page (like saxon.me).
+  Usage: {% include cite.html pub="Exact title in publications.yml" label="WWW 2025" %}
+  The blurb is the project page's `description`.
+{%- endcomment -%}
+{%- assign cpub = site.data.publications | where: "title", include.pub | first -%}
+{%- assign curl = cpub.links.website | default: cpub.links.abstract -%}
+{%- assign cpage = site.pages | where: "permalink", cpub.links.website | first -%}
+{%- assign cid = include.label | slugify | prepend: "cite-" -%}
+<span class="cite"><a href="{{ curl }}">{{ include.label }}</a><button type="button" class="cite-plus" aria-expanded="false" aria-controls="{{ cid }}" aria-label="Preview: {{ cpub.title | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="12" x2="17" y2="12"/><line x1="12" y1="7" x2="12" y2="17"/></svg></button><span class="cite-pop" id="{{ cid }}" hidden><a class="cite-card" href="{{ curl }}">{% if cpage.image %}<img src="{{ cpage.image }}" alt="" loading="lazy">{% elsif cpub.thumbnail %}<img src="{{ cpub.thumbnail }}" alt="" loading="lazy">{% endif %}<span class="cite-title">{{ cpub.title }}</span>{% if cpage.description %}<span class="cite-desc">{{ cpage.description }}</span>{% endif %}<span class="cite-go">{% if cpub.links.website %}Project page{% else %}Paper{% endif %} →</span></a></span></span>

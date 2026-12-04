@@ -1,0 +1,9 @@
+{%- comment -%}
+  Usage: {% include figure.html img="/path.png" caption="Markdown caption" alt="..." width="narrow|wide" %}
+{%- endcomment -%}
+<figure class="pj-figure{% if include.width %} is-{{ include.width }}{% endif %}">
+    <img src="{{ include.img }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy">
+    {%- if include.caption %}
+    <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+    {%- endif %}
+</figure>

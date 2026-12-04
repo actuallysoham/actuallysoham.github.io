@@ -1,0 +1,159 @@
+{%- comment -%}
+  Project page for a paper, in the style of https://nerfies.github.io
+  (template CC BY-SA 4.0, credited in the footer).
+
+  Front matter:
+    pub:          exact title in _data/publications.yml (authors, venue, links, bibtex come from there)
+    short_title:  optional, e.g. "Supernotes", shown above the full title
+    affiliations: list of institutions
+    author_affils: map of author name -> list of affiliation numbers (1-based)
+    author_marks: optional map of author name -> marker (e.g. "*")
+    mark_notes:   optional list of footnotes for the markers
+    arxiv:        optional arXiv URL
+    tldr:         one-sentence summary shown under the teaser
+    teaser:       { img, caption }
+{%- endcomment -%}
+{%- assign pub = site.data.publications | where: "title", page.pub | first -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% seo %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+    <link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
+    <script src="https://kit.fontawesome.com/1c285cdea4.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <script>
+        // Follow the main site's light/dark choice; other site themes fall back to light
+        (function() {
+            let theme = null;
+            try { theme = localStorage.getItem('theme'); } catch (e) {}
+            if (theme !== 'dark' && theme !== 'light') {
+                theme = theme ? 'light' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            }
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+<body>
+    <header class="pj-top">
+        <a href="/">Soham De</a>
+        <a href="/research">All research <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main>
+        <section class="pj-hero">
+            {%- if page.short_title %}<p class="pj-kicker">{{ page.short_title }}</p>{% endif %}
+            <h1 class="pj-title">{{ pub.title }}</h1>
+
+            <p class="pj-authors">
+                {%- for author in pub.authors -%}
+                {%- assign first = author | split: " " | first -%}
+                {%- assign last = author | split: " " | last -%}
+                {%- assign url = nil -%}
+                {%- if author == "Soham De" -%}{%- assign url = "/" -%}{%- endif -%}
+                {%- unless url -%}
+                    {%- for p in site.data.people -%}
+                        {%- assign pf = p.name | split: " " | first -%}
+                        {%- assign pl = p.name | split: " " | last -%}
+                        {%- if p.name == author or pf == first and pl == last -%}{%- assign url = p.url -%}{%- break -%}{%- endif -%}
+                    {%- endfor -%}
+                {%- endunless -%}
+                <span class="pj-author">
+                    {%- if url -%}<a href="{{ url }}">{{ author }}</a>{%- else -%}{{ author }}{%- endif -%}
+                    {%- assign af = page.author_affils[author] -%}
+                    {%- assign mk = page.author_marks[author] -%}
+                    {%- if af or mk -%}<sup>{{ af | join: "," }}{{ mk }}</sup>{%- endif -%}
+                </span>
+                {%- endfor -%}
+            </p>
+
+            {%- if page.affiliations %}
+            <p class="pj-affils">
+                {%- for a in page.affiliations -%}
+                <span>{% if page.affiliations.size > 1 %}<sup>{{ forloop.index }}</sup>{% endif %}{{ a }}</span>
+                {%- endfor -%}
+            </p>
+            {%- endif %}
+            {%- if page.mark_notes %}
+            <p class="pj-marks">{% for n in page.mark_notes %}<span>{{ n }}</span>{% endfor %}</p>
+            {%- endif %}
+
+            <p class="pj-venue">{{ pub.venue }} {{ pub.year }}</p>
+
+            <div class="pj-buttons">
+                {%- if pub.links.paper %}
+                <a class="pj-btn" href="{{ pub.links.paper }}"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>Paper</span></a>
+                {%- endif %}
+                {%- if page.arxiv %}
+                <a class="pj-btn" href="{{ page.arxiv }}"><i class="ai ai-arxiv" aria-hidden="true"></i><span>arXiv</span></a>
+                {%- endif %}
+                {%- if pub.links.code %}
+                <a class="pj-btn" href="{{ pub.links.code }}"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span></a>
+                {%- endif %}
+                {%- for b in page.extra_buttons %}
+                <a class="pj-btn" href="{{ b.url }}"><i class="{{ b.icon }}" aria-hidden="true"></i><span>{{ b.label }}</span></a>
+                {%- endfor %}
+                {%- if pub.bibtex %}
+                <a class="pj-btn" href="#bibtex"><i class="fas fa-quote-right" aria-hidden="true"></i><span>BibTeX</span></a>
+                {%- endif %}
+            </div>
+        </section>
+
+        {%- if page.teaser %}
+        <section class="pj-teaser">
+            <figure>
+                <img src="{{ page.teaser.img }}" alt="{{ page.teaser.alt | default: page.teaser.caption | strip_html | escape }}">
+                {%- if page.teaser.caption %}<figcaption>{{ page.teaser.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+            </figure>
+            {%- if page.tldr %}<p class="pj-tldr">{{ page.tldr | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+        </section>
+        {%- endif %}
+
+        <section class="pj-section">
+            <h2>Abstract</h2>
+            <div class="pj-abstract">{{ page.abstract | markdownify }}</div>
+        </section>
+
+        <div class="pj-body">
+            {{ content }}
+        </div>
+
+        {%- if pub.bibtex %}
+        <section class="pj-section" id="bibtex">
+            <div class="pj-bib-head">
+                <h2>BibTeX</h2>
+                <button type="button" class="pj-copy" data-target="pj-bib">Copy</button>
+            </div>
+            <pre><code id="pj-bib">{{ pub.bibtex | strip | escape }}</code></pre>
+        </section>
+        {%- endif %}
+    </main>
+
+    <footer class="pj-footer">
+        <p class="pj-disclaimer">
+            This page was generated from the paper's arXiv source using Claude Opus 5.5, and edited by Soham.
+            Please refer to the <a href="{{ pub.links.paper | default: page.arxiv }}">published manuscript</a> for all details.
+        </p>
+        <p>
+            This page's design is adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page,
+            licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+        </p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.pj-copy').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const text = document.getElementById(btn.dataset.target).textContent;
+                const done = () => { btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500); };
+                if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, () => {});
+            });
+        });
+    </script>
+</body>
+</html>

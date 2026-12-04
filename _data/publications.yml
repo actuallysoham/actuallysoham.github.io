@@ -14,6 +14,7 @@
   year: 2027
   thumbnail: "/assets/images/papers/collab_notes.png"
   links:
+    website: "/projects/collaborative-notes/"
     abstract: "https://arxiv.org/abs/2606.30905"
     paper: "https://arxiv.org/pdf/2606.30905"
   bibtex: |
@@ -52,6 +53,7 @@
     - "Safwan Hossain"
     - "Michael Inzlicht"
     - "Gauri Jain"
+    - "Zaria Jalan"
     - "Yanchen Jiang"
     - "Alexander P. Landry"
     - "Yphtach Lelkes"
@@ -76,12 +78,13 @@
   year: 2026
   thumbnail: "/assets/images/papers/prc.png"
   links:
+    website: "/projects/prosocial-ranking-challenge/"
     abstract: "https://arxiv.org/abs/2603.19626"
     paper: "https://arxiv.org/pdf/2603.19626"
   bibtex: |
     @article{stray2026prosocial,
       title={The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement},
-      author={Stray, Jonathan and Baker, Ian and Beknazar-Yuzbashev, George and Budak, Ceren and Kamin, Julia and Rutherford, Kylan and Stalinski, Mateusz and Acosta, Tin and Bail, Chris and Bernstein, Michael and Brandt, Mark and Bruckman, Amy and Chhabra, Anshuman and De, Soham and Duskin, Kayla and Fish, Sara and Goldberg, Beth and Guess, Andy and Hadfield-Menell, Dylan and Haroon, Muhammed and Hossain, Safwan and Inzlicht, Michael and Jain, Gauri and Jiang, Yanchen and Landry, Alexander P. and Lelkes, Yphtach and Lu, Hongfan and Mason, Peter and McCoy, Jennifer and Milli, Smitha and Resnick, Paul and Saltz, Emily and Saveski, Martin and Schirch, Lisa and Spohn, Max and Srinivasan, Siddarth and Tatore, Alexis and Thorburn, Luke and Tucker, Joshua A. and Willer, Robb and Wojcieszak, Magdalena and Wuthrich, Manuel and Zheng, Sylvan},
+      author={Stray, Jonathan and Baker, Ian and Beknazar-Yuzbashev, George and Budak, Ceren and Kamin, Julia and Rutherford, Kylan and Stalinski, Mateusz and Acosta, Tin and Bail, Chris and Bernstein, Michael and Brandt, Mark and Bruckman, Amy and Chhabra, Anshuman and De, Soham and Duskin, Kayla and Fish, Sara and Goldberg, Beth and Guess, Andy and Hadfield-Menell, Dylan and Haroon, Muhammed and Hossain, Safwan and Inzlicht, Michael and Jain, Gauri and Jalan, Zaria and Jiang, Yanchen and Landry, Alexander P. and Lelkes, Yphtach and Lu, Hongfan and Mason, Peter and McCoy, Jennifer and Milli, Smitha and Resnick, Paul and Saltz, Emily and Saveski, Martin and Schirch, Lisa and Spohn, Max and Srinivasan, Siddarth and Tatore, Alexis and Thorburn, Luke and Tucker, Joshua A. and Willer, Robb and Wojcieszak, Magdalena and Wuthrich, Manuel and Zheng, Sylvan},
       journal={arXiv preprint},
       year={2026}
     }
@@ -101,6 +104,7 @@
   year: 2026
   thumbnail: "/assets/images/papers/teaser_qtq.png"
   links:
+    website: "/projects/question-the-questions/"
     abstract: "https://arxiv.org/abs/2511.04588"
     paper: "https://arxiv.org/pdf/2511.04588"
   bibtex: |
@@ -130,6 +134,7 @@
   thumbnail: "/assets/images/papers/cnllmfuture-thumb.png"
   abstract: "This paper argues for a new paradigm for Community Notes in the LLM era: an open ecosystem where both humans and LLMs can write notes, and the decision of which notes are helpful enough to show remains in the hands of humans. This approach can accelerate the delivery of notes, while maintaining trust and legitimacy through Community Notes' foundational principle: A community of diverse human raters collectively serve as the ultimate evaluator and arbiter of what is helpful. Further, the feedback from this diverse community can be used to improve LLMs' ability to produce accurate, unbiased, broadly helpful notes--what we term Reinforcement Learning from Community Feedback (RLCF). This becomes a two-way street: LLMs serve as an asset to humans--helping deliver context quickly and with minimal effort--while human feedback, in turn, enhances the performance of LLMs. This paper describes how such a system can work, its benefits, key new risks and challenges it introduces, and a research agenda to solve those challenges and realize the potential of this approach."  # Truncated for brevity
   links:
+    website: "/projects/scaling-human-judgment/"
     abstract: "https://tsjournal.org/index.php/jots/article/view/255"
     paper: "https://tsjournal.org/index.php/jots/article/view/255/91"
   bibtex: |
@@ -154,6 +159,7 @@
   thumbnail: "/assets/images/papers/supernotes-thumb.png"
   abstract: "X's Community Notes, a crowd-sourced fact-checking system, allows users to annotate potentially misleading posts..."  # Truncated for brevity
   links:
+    website: "/projects/supernotes/"
     abstract: "https://doi.org/10.1145/3696410.3714934"
     paper: "https://dl.acm.org/doi/pdf/10.1145/3696410.3714934"
     code: "https://github.com/Saveski-Lab/supernotes"
