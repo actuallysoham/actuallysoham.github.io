@@ -1,0 +1,38 @@
+name: Update site views
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # daily, ~1-2am Seattle time
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency: siteviews
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install "google-analytics-data<1"
+
+      - name: Fetch stats from Google Analytics
+        env:
+          GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
+          GA_CREDENTIALS: ${{ secrets.GA_CREDENTIALS }}
+        run: |
+          printf '%s' "$GA_CREDENTIALS" > "$RUNNER_TEMP/ga-key.json"
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/ga-key.json" python .github/scripts/fetch_siteviews.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/siteviews.json
+          git diff --cached --quiet || { git commit -m "Update site views"; git push; }
