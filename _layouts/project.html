@@ -29,12 +29,12 @@
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script>
-        // Follow the main site's light/dark choice; other site themes fall back to light
+        // Follow the main site's light/dark choice
         (function() {
             let theme = null;
             try { theme = localStorage.getItem('theme'); } catch (e) {}
             if (theme !== 'dark' && theme !== 'light') {
-                theme = theme ? 'light' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                theme = 'light';
             }
             document.documentElement.setAttribute('data-theme', theme);
         })();

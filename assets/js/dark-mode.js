@@ -2,9 +2,6 @@
     const THEMES = [
         { name: 'light',     icon: 'fa-sun' },
         { name: 'dark',      icon: 'fa-moon' },
-        { name: 'edgy',      icon: 'fa-bolt' },
-        { name: 'aesthetic', icon: 'fa-feather' },
-        { name: 'retro',     icon: 'fa-floppy-disk' },
     ];
 
     function getTheme() {

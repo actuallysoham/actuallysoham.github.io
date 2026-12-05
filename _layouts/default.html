@@ -14,8 +14,8 @@
         (function() {
             let theme = null;
             try { theme = localStorage.getItem('theme'); } catch (e) {}
-            if (!theme) {
-                theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            if (theme !== 'light' && theme !== 'dark') {
+                theme = 'light';
             }
             document.documentElement.setAttribute('data-theme', theme);
             document.documentElement.classList.add('js');
@@ -34,7 +34,7 @@
                 <a href="/gallery" {% if page.url contains "gallery" %}class="active" aria-current="page"{% endif %}>Gallery</a>
             </div>
             <div class="nav-actions">
-                <button class="dark-mode-toggle" aria-label="Change theme" title="Change theme">
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
                     <i class="theme-icon fa-solid fa-sun"></i>
                 </button>
                 <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
