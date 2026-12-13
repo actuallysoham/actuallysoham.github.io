@@ -2,7 +2,8 @@
 it to assets/data/siteviews.json, which the /siteviews/ page renders.
 
 Runs daily from .github/workflows/siteviews.yml. Needs:
-  GA_PROPERTY_ID                  numeric GA4 property ID (not the G-... ID)
+  GA_PROPERTY_ID                  numeric GA4 property ID (not the G-... ID);
+                                  set in the workflow file
   GOOGLE_APPLICATION_CREDENTIALS  path to a service-account JSON key that has
                                   Viewer access on that property
 """
@@ -15,7 +16,32 @@ from google.analytics.data_v1beta.types import (
     DateRange, Dimension, Metric, OrderBy, RunReportRequest,
 )
 
-PROPERTY = "properties/" + os.environ["GA_PROPERTY_ID"].strip()
+import sys
+
+
+def fail(msg):
+    print("::error::" + msg)
+    sys.exit(1)
+
+
+prop = os.environ.get("GA_PROPERTY_ID", "").strip()
+if not prop:
+    fail("GA_PROPERTY_ID is not set in .github/workflows/siteviews.yml.")
+if not prop.isdigit():
+    fail(f"GA_PROPERTY_ID should be the numeric Property ID (Admin > Property details), "
+         f"not the G-... measurement ID or the stream ID. Got something starting with {prop[:2]!r}.")
+
+key = os.environ.get("GOOGLE_APPLICATION_CREDENTIALS", "")
+try:
+    with open(key) as fh:
+        key_data = json.load(fh)
+except (OSError, ValueError):
+    fail("GA_CREDENTIALS secret is missing or is not valid JSON. Paste the whole service-account .json file into it.")
+if key_data.get("type") != "service_account":
+    fail("GA_CREDENTIALS is JSON but not a service-account key (expected \"type\": \"service_account\").")
+print(f"Using property {prop} as {key_data.get('client_email')}")
+
+PROPERTY = "properties/" + prop
 SINCE = os.environ.get("SINCE", "2026-12-04")  # day tracking started
 OUT = os.environ.get("OUT", "assets/data/siteviews.json")
 DAYS = 90
@@ -34,7 +60,18 @@ def report(dims, metrics, start, order_by=None, limit=None):
         kwargs["order_bys"] = [OrderBy(metric=OrderBy.MetricOrderBy(metric_name=order_by), desc=True)]
     if limit:
         kwargs["limit"] = limit
-    res = client.run_report(RunReportRequest(**kwargs))
+    try:
+        res = client.run_report(RunReportRequest(**kwargs))
+    except Exception as e:  # turn Google's long errors into a pointer at the setup step
+        text = str(e)
+        if "has not been used" in text or "SERVICE_DISABLED" in text or "is disabled" in text:
+            fail("The Google Analytics Data API is not enabled in the Google Cloud project that owns "
+                 "this service account. Enable it under APIs & Services > Library. Details: " + text[:300])
+        if "PERMISSION_DENIED" in text or "403" in text or "permission" in text.lower():
+            fail(f"The service account {key_data.get('client_email')} cannot read property {prop}. "
+                 "In Google Analytics go to Admin > Property access management and add it as Viewer. "
+                 "Details: " + text[:300])
+        fail("Google Analytics request failed: " + text[:500])
     return [
         ([d.value for d in r.dimension_values], [int(float(m.value)) for m in r.metric_values])
         for r in res.rows

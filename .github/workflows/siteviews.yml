@@ -14,9 +14,9 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -24,7 +24,7 @@ jobs:
 
       - name: Fetch stats from Google Analytics
         env:
-          GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
+          GA_PROPERTY_ID: "567471909"   # not secret on its own; the key below grants access
           GA_CREDENTIALS: ${{ secrets.GA_CREDENTIALS }}
         run: |
           printf '%s' "$GA_CREDENTIALS" > "$RUNNER_TEMP/ga-key.json"
