@@ -1555,7 +1555,9 @@ a[href="/cv.pdf"],
 
 .cafe-page {
     max-width: 900px;
-    margin: 0 auto;
+    /* left/right only, so .content keeps its top margin that clears the fixed navbar */
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* Match blog post vertical rhythm (e.g. phd-advice) */
