@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-13T04:34:26Z",
+ "updated": "2026-12-14T00:50:46Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 169,
-   "visitors": 79
+   "views": 236,
+   "visitors": 91
   },
   "d30": {
-   "views": 169,
-   "visitors": 79
+   "views": 236,
+   "visitors": 91
   },
   "d7": {
-   "views": 127,
-   "visitors": 69
+   "views": 169,
+   "visitors": 64
   }
  },
  "daily": [
@@ -58,11 +58,16 @@
   ],
   [
    "2026-12-12",
-   11,
-   7
+   55,
+   16
   ],
   [
    "2026-12-13",
+   23,
+   6
+  ],
+  [
+   "2026-12-14",
    0,
    0
   ]
@@ -71,20 +76,20 @@
   [
    "US",
    "United States",
-   34,
-   96
+   38,
+   107
   ],
   [
    "SG",
    "Singapore",
-   10,
-   10
+   12,
+   12
   ],
   [
    "IN",
    "India",
-   6,
-   25
+   10,
+   76
   ],
   [
    "FR",
@@ -147,6 +152,12 @@
    1
   ],
   [
+   "IE",
+   "Ireland",
+   1,
+   1
+  ],
+  [
    "IL",
    "Israel",
    1,
@@ -183,8 +194,20 @@
    1
   ],
   [
+   "NP",
+   "Nepal",
+   1,
+   1
+  ],
+  [
    "PA",
    "Panama",
+   1,
+   1
+  ],
+  [
+   "PT",
+   "Portugal",
    1,
    1
   ],
@@ -216,23 +239,31 @@
  "pages": [
   [
    "/",
-   96
+   122
   ],
   [
    "/people",
-   13
+   19
   ],
   [
    "/research",
-   13
+   17
   ],
   [
    "/blog",
-   11
+   16
+  ],
+  [
+   "/seattle-cafe-list.html",
+   16
+  ],
+  [
+   "/siteviews/",
+   13
   ],
   [
    "/gallery",
-   7
+   9
   ],
   [
    "/projects/collaborative-notes/",
@@ -243,50 +274,42 @@
    5
   ],
   [
-   "/seattle-cafe-list.html",
-   4
-  ],
-  [
    "/gallery/tanvi",
-   2
-  ],
-  [
-   "/projects/prosocial-ranking-challenge/",
    2
   ]
  ],
  "sources": [
   [
    "(direct)",
-   72
+   82
   ],
   [
    "google",
-   12
+   18
+  ],
+  [
+   "github.com",
+   4
+  ],
+  [
+   "(not set)",
+   2
   ],
   [
    "cn.bing.com",
    2
   ],
   [
-   "noteagents.org",
+   "ig",
    2
   ],
   [
-   "(not set)",
-   1
+   "instagram.com",
+   2
   ],
   [
-   "bing",
-   1
-  ],
-  [
-   "chatgpt.com",
-   1
-  ],
-  [
-   "github.com",
-   1
+   "m.facebook.com",
+   2
   ]
  ]
 }
