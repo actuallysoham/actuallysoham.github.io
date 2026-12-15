@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14T00:50:46Z",
+ "updated": "2026-12-15T06:34:49Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 236,
-   "visitors": 91
+   "views": 255,
+   "visitors": 103
   },
   "d30": {
-   "views": 236,
-   "visitors": 91
+   "views": 255,
+   "visitors": 103
   },
   "d7": {
-   "views": 169,
-   "visitors": 64
+   "views": 171,
+   "visitors": 66
   }
  },
  "daily": [
@@ -63,11 +63,16 @@
   ],
   [
    "2026-12-13",
-   23,
-   6
+   31,
+   10
   ],
   [
    "2026-12-14",
+   11,
+   10
+  ],
+  [
+   "2026-12-15",
    0,
    0
   ]
@@ -76,8 +81,8 @@
   [
    "US",
    "United States",
-   38,
-   107
+   45,
+   118
   ],
   [
    "SG",
@@ -89,13 +94,19 @@
    "IN",
    "India",
    10,
-   76
+   79
   ],
   [
    "FR",
    "France",
-   5,
-   5
+   6,
+   6
+  ],
+  [
+   "CN",
+   "China",
+   3,
+   3
   ],
   [
    "GB",
@@ -110,14 +121,20 @@
    2
   ],
   [
-   "CN",
-   "China",
+   "DE",
+   "Germany",
    2,
-   2
+   8
   ],
   [
    "HK",
    "Hong Kong",
+   2,
+   2
+  ],
+  [
+   "NP",
+   "Nepal",
    2,
    2
   ],
@@ -138,12 +155,6 @@
    "Brazil",
    1,
    1
-  ],
-  [
-   "DE",
-   "Germany",
-   1,
-   7
   ],
   [
    "ES",
@@ -194,14 +205,14 @@
    1
   ],
   [
-   "NP",
-   "Nepal",
+   "PA",
+   "Panama",
    1,
    1
   ],
   [
-   "PA",
-   "Panama",
+   "PK",
+   "Pakistan",
    1,
    1
   ],
@@ -239,10 +250,14 @@
  "pages": [
   [
    "/",
-   122
+   135
   ],
   [
    "/people",
+   20
+  ],
+  [
+   "/blog",
    19
   ],
   [
@@ -250,16 +265,12 @@
    17
   ],
   [
-   "/blog",
-   16
-  ],
-  [
    "/seattle-cafe-list.html",
    16
   ],
   [
    "/siteviews/",
-   13
+   15
   ],
   [
    "/gallery",
@@ -281,19 +292,15 @@
  "sources": [
   [
    "(direct)",
-   82
+   93
   ],
   [
    "google",
-   18
+   20
   ],
   [
    "github.com",
-   4
-  ],
-  [
-   "(not set)",
-   2
+   6
   ],
   [
    "cn.bing.com",
@@ -309,6 +316,10 @@
   ],
   [
    "m.facebook.com",
+   2
+  ],
+  [
+   "noteagents.org",
    2
   ]
  ]
