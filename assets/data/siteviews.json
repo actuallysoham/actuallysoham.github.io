@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-15T06:34:49Z",
+ "updated": "2026-12-16T04:18:08Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 255,
-   "visitors": 103
+   "views": 271,
+   "visitors": 117
   },
   "d30": {
-   "views": 255,
-   "visitors": 103
+   "views": 271,
+   "visitors": 117
   },
   "d7": {
-   "views": 171,
-   "visitors": 66
+   "views": 167,
+   "visitors": 72
   }
  },
  "daily": [
@@ -68,11 +68,16 @@
   ],
   [
    "2026-12-14",
-   11,
-   10
+   12,
+   11
   ],
   [
    "2026-12-15",
+   15,
+   15
+  ],
+  [
+   "2026-12-16",
    0,
    0
   ]
@@ -81,20 +86,26 @@
   [
    "US",
    "United States",
-   45,
-   118
+   50,
+   124
   ],
   [
    "SG",
    "Singapore",
-   12,
-   12
+   13,
+   13
   ],
   [
    "IN",
    "India",
    10,
-   79
+   80
+  ],
+  [
+   "CN",
+   "China",
+   7,
+   7
   ],
   [
    "FR",
@@ -103,14 +114,14 @@
    6
   ],
   [
-   "CN",
-   "China",
-   3,
-   3
-  ],
-  [
    "GB",
    "United Kingdom",
+   4,
+   4
+  ],
+  [
+   "HK",
+   "Hong Kong",
    3,
    3
   ],
@@ -121,14 +132,20 @@
    2
   ],
   [
+   "AR",
+   "Argentina",
+   2,
+   2
+  ],
+  [
    "DE",
    "Germany",
    2,
    8
   ],
   [
-   "HK",
-   "Hong Kong",
+   "ES",
+   "Spain",
    2,
    2
   ],
@@ -145,20 +162,8 @@
    2
   ],
   [
-   "AR",
-   "Argentina",
-   1,
-   1
-  ],
-  [
    "BR",
    "Brazil",
-   1,
-   1
-  ],
-  [
-   "ES",
-   "Spain",
    1,
    1
   ],
@@ -250,19 +255,19 @@
  "pages": [
   [
    "/",
-   135
+   145
   ],
   [
    "/people",
-   20
+   22
   ],
   [
    "/blog",
-   19
+   20
   ],
   [
    "/research",
-   17
+   18
   ],
   [
    "/seattle-cafe-list.html",
@@ -282,25 +287,25 @@
   ],
   [
    "/projects/question-the-questions/",
-   5
+   6
   ],
   [
-   "/gallery/tanvi",
-   2
+   "/projects/scaling-human-judgment/",
+   3
   ]
  ],
  "sources": [
   [
    "(direct)",
-   93
+   104
   ],
   [
    "google",
-   20
+   24
   ],
   [
    "github.com",
-   6
+   7
   ],
   [
    "cn.bing.com",
