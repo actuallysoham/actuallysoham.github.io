@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T04:18:08Z",
+ "updated": "2026-12-16T19:25:54Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 271,
-   "visitors": 117
+   "views": 285,
+   "visitors": 122
   },
   "d30": {
-   "views": 271,
-   "visitors": 117
+   "views": 285,
+   "visitors": 122
   },
   "d7": {
-   "views": 167,
-   "visitors": 72
+   "views": 181,
+   "visitors": 77
   }
  },
  "daily": [
@@ -73,21 +73,21 @@
   ],
   [
    "2026-12-15",
-   15,
-   15
+   25,
+   20
   ],
   [
    "2026-12-16",
-   0,
-   0
+   4,
+   1
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   50,
-   124
+   54,
+   137
   ],
   [
    "SG",
@@ -150,6 +150,12 @@
    2
   ],
   [
+   "JP",
+   "Japan",
+   2,
+   2
+  ],
+  [
    "NP",
    "Nepal",
    2,
@@ -182,12 +188,6 @@
   [
    "IT",
    "Italy",
-   1,
-   1
-  ],
-  [
-   "JP",
-   "Japan",
    1,
    1
   ],
@@ -255,23 +255,23 @@
  "pages": [
   [
    "/",
-   145
+   151
   ],
   [
    "/people",
-   22
+   23
   ],
   [
    "/blog",
-   20
+   21
   ],
   [
    "/research",
-   18
+   21
   ],
   [
    "/seattle-cafe-list.html",
-   16
+   17
   ],
   [
    "/siteviews/",
@@ -297,15 +297,19 @@
  "sources": [
   [
    "(direct)",
-   104
+   108
   ],
   [
    "google",
-   24
+   25
   ],
   [
    "github.com",
    7
+  ],
+  [
+   "linkedin.com",
+   3
   ],
   [
    "cn.bing.com",
@@ -321,10 +325,6 @@
   ],
   [
    "m.facebook.com",
-   2
-  ],
-  [
-   "noteagents.org",
    2
   ]
  ]
