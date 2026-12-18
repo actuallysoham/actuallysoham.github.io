@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17T15:46:38Z",
+ "updated": "2026-12-18T15:44:34Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 340,
-   "visitors": 127
+   "views": 367,
+   "visitors": 137
   },
   "d30": {
-   "views": 340,
-   "visitors": 127
+   "views": 367,
+   "visitors": 137
   },
   "d7": {
-   "views": 206,
-   "visitors": 63
+   "views": 209,
+   "visitors": 67
   }
  },
  "daily": [
@@ -83,6 +83,11 @@
   ],
   [
    "2026-12-17",
+   27,
+   12
+  ],
+  [
+   "2026-12-18",
    1,
    1
   ]
@@ -91,8 +96,8 @@
   [
    "US",
    "United States",
-   56,
-   185
+   61,
+   194
   ],
   [
    "SG",
@@ -103,8 +108,14 @@
   [
    "IN",
    "India",
-   10,
-   81
+   11,
+   95
+  ],
+  [
+   "FR",
+   "France",
+   8,
+   8
   ],
   [
    "CN",
@@ -113,16 +124,16 @@
    7
   ],
   [
-   "FR",
-   "France",
-   7,
-   7
-  ],
-  [
    "GB",
    "United Kingdom",
-   5,
-   5
+   6,
+   6
+  ],
+  [
+   "DE",
+   "Germany",
+   3,
+   9
   ],
   [
    "HK",
@@ -141,12 +152,6 @@
    "Argentina",
    2,
    2
-  ],
-  [
-   "DE",
-   "Germany",
-   2,
-   8
   ],
   [
    "ES",
@@ -257,6 +262,12 @@
    1
   ],
   [
+   "VN",
+   "Vietnam",
+   1,
+   1
+  ],
+  [
    "ZA",
    "South Africa",
    1,
@@ -266,15 +277,15 @@
  "pages": [
   [
    "/",
-   173
-  ],
-  [
-   "/people",
-   29
+   190
   ],
   [
    "/research",
-   29
+   31
+  ],
+  [
+   "/people",
+   30
   ],
   [
    "/blog",
@@ -282,7 +293,7 @@
   ],
   [
    "/siteviews/",
-   19
+   20
   ],
   [
    "/seattle-cafe-list.html",
@@ -290,11 +301,11 @@
   ],
   [
    "/gallery",
-   15
+   16
   ],
   [
    "/projects/collaborative-notes/",
-   8
+   10
   ],
   [
    "/projects/question-the-questions/",
@@ -302,21 +313,25 @@
   ],
   [
    "/projects/scaling-human-judgment/",
-   3
+   5
   ]
  ],
  "sources": [
   [
    "(direct)",
-   111
+   119
   ],
   [
    "google",
-   36
+   39
   ],
   [
    "github.com",
-   8
+   13
+  ],
+  [
+   "(not set)",
+   3
   ],
   [
    "linkedin.com",
@@ -332,10 +347,6 @@
   ],
   [
    "instagram.com",
-   2
-  ],
-  [
-   "m.facebook.com",
    2
   ]
  ]
