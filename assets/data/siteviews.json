@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-18T15:44:34Z",
+ "updated": "2026-12-19T14:58:08Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 367,
-   "visitors": 137
+   "views": 379,
+   "visitors": 144
   },
   "d30": {
-   "views": 367,
-   "visitors": 137
+   "views": 379,
+   "visitors": 144
   },
   "d7": {
-   "views": 209,
-   "visitors": 67
+   "views": 166,
+   "visitors": 59
   }
  },
  "daily": [
@@ -88,16 +88,21 @@
   ],
   [
    "2026-12-18",
-   1,
-   1
+   11,
+   7
+  ],
+  [
+   "2026-12-19",
+   2,
+   2
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   61,
-   194
+   63,
+   201
   ],
   [
    "SG",
@@ -114,8 +119,8 @@
   [
    "FR",
    "France",
-   8,
-   8
+   9,
+   9
   ],
   [
    "CN",
@@ -126,8 +131,8 @@
   [
    "GB",
    "United Kingdom",
-   6,
-   6
+   7,
+   7
   ],
   [
    "DE",
@@ -214,8 +219,20 @@
    1
   ],
   [
+   "KR",
+   "South Korea",
+   1,
+   1
+  ],
+  [
    "KZ",
    "Kazakhstan",
+   1,
+   1
+  ],
+  [
+   "LK",
+   "Sri Lanka",
    1,
    1
   ],
@@ -262,6 +279,12 @@
    1
   ],
   [
+   "TH",
+   "Thailand",
+   1,
+   1
+  ],
+  [
    "VN",
    "Vietnam",
    1,
@@ -277,15 +300,15 @@
  "pages": [
   [
    "/",
-   190
+   198
   ],
   [
    "/research",
-   31
+   33
   ],
   [
    "/people",
-   30
+   31
   ],
   [
    "/blog",
@@ -313,28 +336,28 @@
   ],
   [
    "/projects/scaling-human-judgment/",
-   5
+   6
   ]
  ],
  "sources": [
   [
    "(direct)",
-   119
+   125
   ],
   [
    "google",
-   39
+   40
   ],
   [
    "github.com",
    13
   ],
   [
-   "(not set)",
+   "linkedin.com",
    3
   ],
   [
-   "linkedin.com",
+   "scholar.google.com",
    3
   ],
   [
