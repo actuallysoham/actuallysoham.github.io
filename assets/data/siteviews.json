@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-20T15:13:54Z",
+ "updated": "2026-12-21T18:54:01Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 387,
-   "visitors": 151
+   "views": 400,
+   "visitors": 160
   },
   "d30": {
-   "views": 387,
-   "visitors": 151
+   "views": 400,
+   "visitors": 160
   },
   "d7": {
-   "views": 143,
+   "views": 144,
    "visitors": 59
   }
  },
@@ -98,16 +98,21 @@
   ],
   [
    "2026-12-20",
-   1,
-   1
+   11,
+   9
+  ],
+  [
+   "2026-12-21",
+   3,
+   3
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   66,
-   204
+   70,
+   209
   ],
   [
    "SG",
@@ -119,7 +124,13 @@
    "IN",
    "India",
    11,
-   96
+   99
+  ],
+  [
+   "CN",
+   "China",
+   10,
+   10
   ],
   [
    "FR",
@@ -128,16 +139,10 @@
    9
   ],
   [
-   "CN",
-   "China",
-   8,
-   8
-  ],
-  [
    "GB",
    "United Kingdom",
-   7,
-   7
+   8,
+   8
   ],
   [
    "DE",
@@ -160,6 +165,12 @@
   [
    "AR",
    "Argentina",
+   2,
+   2
+  ],
+  [
+   "BR",
+   "Brazil",
    2,
    2
   ],
@@ -194,8 +205,8 @@
    4
   ],
   [
-   "BR",
-   "Brazil",
+   "ID",
+   "Indonesia",
    1,
    1
   ],
@@ -311,11 +322,11 @@
  "pages": [
   [
    "/",
-   203
+   211
   ],
   [
    "/research",
-   34
+   35
   ],
   [
    "/people",
@@ -339,11 +350,11 @@
   ],
   [
    "/projects/collaborative-notes/",
-   10
+   11
   ],
   [
    "/projects/question-the-questions/",
-   7
+   8
   ],
   [
    "/projects/scaling-human-judgment/",
@@ -353,19 +364,23 @@
  "sources": [
   [
    "(direct)",
-   131
+   138
   ],
   [
    "google",
-   40
+   41
   ],
   [
    "github.com",
-   14
+   17
   ],
   [
    "scholar.google.com",
    4
+  ],
+  [
+   "aocr.org",
+   3
   ],
   [
    "linkedin.com",
@@ -377,10 +392,6 @@
   ],
   [
    "ig",
-   2
-  ],
-  [
-   "instagram.com",
    2
   ]
  ]
