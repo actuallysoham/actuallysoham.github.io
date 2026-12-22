@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-21T18:54:01Z",
+ "updated": "2026-12-22T16:42:28Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 400,
-   "visitors": 160
+   "views": 454,
+   "visitors": 169
   },
   "d30": {
-   "views": 400,
-   "visitors": 160
+   "views": 454,
+   "visitors": 169
   },
   "d7": {
-   "views": 144,
-   "visitors": 59
+   "views": 173,
+   "visitors": 54
   }
  },
  "daily": [
@@ -103,16 +103,21 @@
   ],
   [
    "2026-12-21",
-   3,
-   3
+   56,
+   16
+  ],
+  [
+   "2026-12-22",
+   1,
+   1
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   70,
-   209
+   76,
+   242
   ],
   [
    "SG",
@@ -123,8 +128,8 @@
   [
    "IN",
    "India",
-   11,
-   99
+   12,
+   118
   ],
   [
    "CN",
@@ -145,16 +150,22 @@
    8
   ],
   [
+   "HK",
+   "Hong Kong",
+   5,
+   5
+  ],
+  [
    "DE",
    "Germany",
    4,
    10
   ],
   [
-   "HK",
-   "Hong Kong",
-   4,
-   4
+   "BR",
+   "Brazil",
+   3,
+   3
   ],
   [
    "(not set)",
@@ -165,12 +176,6 @@
   [
    "AR",
    "Argentina",
-   2,
-   2
-  ],
-  [
-   "BR",
-   "Brazil",
    2,
    2
   ],
@@ -322,60 +327,68 @@
  "pages": [
   [
    "/",
-   211
+   242
   ],
   [
    "/research",
-   35
+   41
   ],
   [
    "/people",
-   33
+   37
   ],
   [
    "/blog",
-   24
+   28
   ],
   [
    "/siteviews/",
-   20
+   21
+  ],
+  [
+   "/gallery",
+   17
   ],
   [
    "/seattle-cafe-list.html",
    17
   ],
   [
-   "/gallery",
-   16
-  ],
-  [
    "/projects/collaborative-notes/",
-   11
+   13
   ],
   [
    "/projects/question-the-questions/",
-   8
+   10
   ],
   [
    "/projects/scaling-human-judgment/",
-   6
+   7
   ]
  ],
  "sources": [
   [
    "(direct)",
-   138
+   147
   ],
   [
    "google",
-   41
+   47
   ],
   [
    "github.com",
-   17
+   20
   ],
   [
    "scholar.google.com",
+   6
+  ],
+  [
+   "(not set)",
+   5
+  ],
+  [
+   "linkedin.com",
    4
   ],
   [
@@ -383,15 +396,7 @@
    3
   ],
   [
-   "linkedin.com",
-   3
-  ],
-  [
    "cn.bing.com",
-   2
-  ],
-  [
-   "ig",
    2
   ]
  ]
