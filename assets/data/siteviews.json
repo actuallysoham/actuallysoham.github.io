@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T16:42:28Z",
+ "updated": "2026-12-23T16:34:27Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 454,
-   "visitors": 169
+   "views": 483,
+   "visitors": 178
   },
   "d30": {
-   "views": 454,
-   "visitors": 169
+   "views": 483,
+   "visitors": 178
   },
   "d7": {
-   "views": 173,
-   "visitors": 54
+   "views": 144,
+   "visitors": 59
   }
  },
  "daily": [
@@ -108,40 +108,45 @@
   ],
   [
    "2026-12-22",
-   1,
-   1
+   28,
+   12
+  ],
+  [
+   "2026-12-23",
+   2,
+   2
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   76,
-   242
+   78,
+   251
   ],
   [
    "SG",
    "Singapore",
-   13,
-   13
+   14,
+   14
   ],
   [
    "IN",
    "India",
-   12,
-   118
+   13,
+   121
+  ],
+  [
+   "FR",
+   "France",
+   11,
+   11
   ],
   [
    "CN",
    "China",
    10,
    10
-  ],
-  [
-   "FR",
-   "France",
-   9,
-   9
   ],
   [
    "GB",
@@ -156,16 +161,22 @@
    5
   ],
   [
+   "BR",
+   "Brazil",
+   4,
+   4
+  ],
+  [
    "DE",
    "Germany",
    4,
    10
   ],
   [
-   "BR",
-   "Brazil",
+   "JP",
+   "Japan",
    3,
-   3
+   14
   ],
   [
    "(not set)",
@@ -186,8 +197,8 @@
    2
   ],
   [
-   "JP",
-   "Japan",
+   "IL",
+   "Israel",
    2,
    2
   ],
@@ -218,12 +229,6 @@
   [
    "IE",
    "Ireland",
-   1,
-   1
-  ],
-  [
-   "IL",
-   "Israel",
    1,
    1
   ],
@@ -327,19 +332,19 @@
  "pages": [
   [
    "/",
-   242
+   257
   ],
   [
    "/research",
-   41
+   47
   ],
   [
    "/people",
-   37
+   42
   ],
   [
    "/blog",
-   28
+   31
   ],
   [
    "/siteviews/",
@@ -369,11 +374,11 @@
  "sources": [
   [
    "(direct)",
-   147
+   157
   ],
   [
    "google",
-   47
+   48
   ],
   [
    "github.com",
@@ -384,20 +389,20 @@
    6
   ],
   [
-   "(not set)",
-   5
+   "cn.bing.com",
+   4
   ],
   [
    "linkedin.com",
    4
   ],
   [
-   "aocr.org",
+   "(not set)",
    3
   ],
   [
-   "cn.bing.com",
-   2
+   "aocr.org",
+   3
   ]
  ]
 }
