@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-25T16:31:56Z",
+ "updated": "2026-12-26T15:40:15Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 504,
-   "visitors": 189
+   "views": 517,
+   "visitors": 198
   },
   "d30": {
-   "views": 504,
-   "visitors": 189
+   "views": 517,
+   "visitors": 198
   },
   "d7": {
-   "views": 127,
-   "visitors": 55
+   "views": 131,
+   "visitors": 56
   }
  },
  "daily": [
@@ -123,16 +123,27 @@
   ],
   [
    "2026-12-25",
-   0,
-   0
+   7,
+   7
+  ],
+  [
+   "2026-12-26",
+   6,
+   3
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   84,
-   263
+   88,
+   267
+  ],
+  [
+   "IN",
+   "India",
+   16,
+   132
   ],
   [
    "SG",
@@ -141,22 +152,16 @@
    14
   ],
   [
-   "IN",
-   "India",
-   13,
-   125
+   "CN",
+   "China",
+   12,
+   12
   ],
   [
    "FR",
    "France",
    12,
    12
-  ],
-  [
-   "CN",
-   "China",
-   11,
-   11
   ],
   [
    "GB",
@@ -279,6 +284,12 @@
    1
   ],
   [
+   "NL",
+   "Netherlands",
+   1,
+   1
+  ],
+  [
    "PA",
    "Panama",
    1,
@@ -342,7 +353,7 @@
  "pages": [
   [
    "/",
-   271
+   278
   ],
   [
    "/research",
@@ -354,15 +365,15 @@
   ],
   [
    "/blog",
-   31
+   32
+  ],
+  [
+   "/gallery",
+   21
   ],
   [
    "/siteviews/",
    21
-  ],
-  [
-   "/gallery",
-   20
   ],
   [
    "/seattle-cafe-list.html",
@@ -384,7 +395,7 @@
  "sources": [
   [
    "(direct)",
-   168
+   176
   ],
   [
    "google",
@@ -392,7 +403,7 @@
   ],
   [
    "github.com",
-   20
+   21
   ],
   [
    "scholar.google.com",
