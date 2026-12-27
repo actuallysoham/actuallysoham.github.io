@@ -171,6 +171,34 @@
       year={2025}
     }
 
+- title: "Community Alignment for AI Community Note Writing"
+  selected: false
+  type: "paper"
+  date: "2026-11-04"
+  authors:
+    - "Haiwen Li"
+    - "Soham De"
+    - "Xiaoyang Cao"
+    - "Jay Baxter"
+    - "Brad Miller"
+    - "Martin Saveski"
+    - "Michiel A. Bakker"
+  venue: "arXiv"
+  year: 2026
+  thumbnail: "/assets/images/papers/ca-writer-thumb.png"
+  links:
+    website: "/projects/community-alignment/"
+    abstract: "https://arxiv.org/abs/2612.30715"
+    paper: "https://arxiv.org/pdf/2612.30715"
+    code: "https://github.com/haiwen-li/community-aligned-writer"
+  bibtex: |
+    @article{li2026community,
+      title={Community Alignment for AI Community Note Writing},
+      author={Li, Haiwen and De, Soham and Cao, Xiaoyang and Baxter, Jay and Miller, Brad and Saveski, Martin and Bakker, Michiel A.},
+      journal={arXiv preprint arXiv:2612.30715},
+      year={2026}
+    }
+
 - title: "Enhancing Crowd-Sourced Fact-Checking Using LLM-Driven Consensus"
   type: "paper"
   authors:
