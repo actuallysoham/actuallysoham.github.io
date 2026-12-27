@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T15:40:15Z",
+ "updated": "2026-12-27T16:06:27Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 517,
-   "visitors": 198
+   "views": 538,
+   "visitors": 204
   },
   "d30": {
-   "views": 517,
-   "visitors": 198
+   "views": 538,
+   "visitors": 204
   },
   "d7": {
-   "views": 131,
+   "views": 141,
    "visitors": 56
   }
  },
@@ -128,6 +128,11 @@
   ],
   [
    "2026-12-26",
+   21,
+   8
+  ],
+  [
+   "2026-12-27",
    6,
    3
   ]
@@ -136,14 +141,20 @@
   [
    "US",
    "United States",
-   88,
-   267
+   91,
+   275
   ],
   [
    "IN",
    "India",
    16,
-   132
+   142
+  ],
+  [
+   "FR",
+   "France",
+   14,
+   14
   ],
   [
    "SG",
@@ -158,20 +169,14 @@
    12
   ],
   [
-   "FR",
-   "France",
-   12,
-   12
+   "HK",
+   "Hong Kong",
+   9,
+   9
   ],
   [
    "GB",
    "United Kingdom",
-   8,
-   8
-  ],
-  [
-   "HK",
-   "Hong Kong",
    8,
    8
   ],
@@ -353,26 +358,26 @@
  "pages": [
   [
    "/",
-   278
+   291
   ],
   [
    "/research",
-   47
+   49
   ],
   [
    "/people",
-   43
+   44
   ],
   [
    "/blog",
-   32
-  ],
-  [
-   "/gallery",
-   21
+   34
   ],
   [
    "/siteviews/",
+   23
+  ],
+  [
+   "/gallery",
    21
   ],
   [
@@ -395,15 +400,15 @@
  "sources": [
   [
    "(direct)",
-   176
+   182
   ],
   [
    "google",
-   50
+   51
   ],
   [
    "github.com",
-   21
+   25
   ],
   [
    "scholar.google.com",
@@ -422,7 +427,7 @@
    3
   ],
   [
-   "ig",
+   "(not set)",
    2
   ]
  ]
