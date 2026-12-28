@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27T16:06:27Z",
+ "updated": "2026-12-28T19:58:58Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 538,
-   "visitors": 204
+   "views": 563,
+   "visitors": 218
   },
   "d30": {
-   "views": 538,
-   "visitors": 204
+   "views": 563,
+   "visitors": 218
   },
   "d7": {
-   "views": 141,
+   "views": 110,
    "visitors": 56
   }
  },
@@ -133,28 +133,33 @@
   ],
   [
    "2026-12-27",
-   6,
-   3
+   27,
+   13
+  ],
+  [
+   "2026-12-28",
+   4,
+   4
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   91,
-   275
+   95,
+   279
   ],
   [
    "IN",
    "India",
-   16,
-   142
+   19,
+   156
   ],
   [
    "FR",
    "France",
-   14,
-   14
+   15,
+   15
   ],
   [
    "SG",
@@ -171,26 +176,26 @@
   [
    "HK",
    "Hong Kong",
-   9,
-   9
+   12,
+   12
   ],
   [
    "GB",
    "United Kingdom",
-   8,
-   8
+   9,
+   9
+  ],
+  [
+   "DE",
+   "Germany",
+   5,
+   11
   ],
   [
    "BR",
    "Brazil",
    4,
    4
-  ],
-  [
-   "DE",
-   "Germany",
-   4,
-   10
   ],
   [
    "JP",
@@ -239,6 +244,12 @@
    "Australia",
    1,
    4
+  ],
+  [
+   "CA",
+   "Canada",
+   1,
+   1
   ],
   [
    "ID",
@@ -358,7 +369,7 @@
  "pages": [
   [
    "/",
-   291
+   304
   ],
   [
    "/research",
@@ -373,12 +384,12 @@
    34
   ],
   [
-   "/siteviews/",
-   23
+   "/gallery",
+   27
   ],
   [
-   "/gallery",
-   21
+   "/siteviews/",
+   23
   ],
   [
    "/seattle-cafe-list.html",
@@ -400,7 +411,7 @@
  "sources": [
   [
    "(direct)",
-   182
+   194
   ],
   [
    "google",
@@ -427,8 +438,8 @@
    3
   ],
   [
-   "(not set)",
-   2
+   "ig",
+   3
   ]
  ]
 }
