@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T17:12:39Z",
+ "updated": "2026-12-30T18:39:58Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 578,
-   "visitors": 233
+   "views": 604,
+   "visitors": 254
   },
   "d30": {
-   "views": 578,
-   "visitors": 233
+   "views": 604,
+   "visitors": 254
   },
   "d7": {
-   "views": 97,
-   "visitors": 60
+   "views": 115,
+   "visitors": 73
   }
  },
  "daily": [
@@ -143,58 +143,63 @@
   ],
   [
    "2026-12-29",
-   5,
-   5
+   29,
+   25
+  ],
+  [
+   "2026-12-30",
+   2,
+   2
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   98,
-   282
+   105,
+   294
   ],
   [
    "FR",
    "France",
-   20,
-   20
+   22,
+   22
   ],
   [
    "IN",
    "India",
-   19,
-   156
+   20,
+   157
   ],
   [
    "SG",
    "Singapore",
-   15,
-   15
+   17,
+   17
   ],
   [
    "CN",
    "China",
-   14,
-   13
+   15,
+   14
   ],
   [
    "HK",
    "Hong Kong",
-   13,
-   13
+   15,
+   15
+  ],
+  [
+   "DE",
+   "Germany",
+   14,
+   20
   ],
   [
    "GB",
    "United Kingdom",
    9,
    9
-  ],
-  [
-   "DE",
-   "Germany",
-   8,
-   14
   ],
   [
    "BR",
@@ -374,19 +379,19 @@
  "pages": [
   [
    "/",
-   316
+   334
   ],
   [
    "/research",
-   49
+   50
   ],
   [
    "/people",
-   44
+   46
   ],
   [
    "/blog",
-   36
+   37
   ],
   [
    "/gallery",
@@ -398,7 +403,7 @@
   ],
   [
    "/seattle-cafe-list.html",
-   17
+   18
   ],
   [
    "/projects/collaborative-notes/",
@@ -406,7 +411,7 @@
   ],
   [
    "/projects/question-the-questions/",
-   10
+   11
   ],
   [
    "/projects/scaling-human-judgment/",
@@ -416,15 +421,15 @@
  "sources": [
   [
    "(direct)",
-   209
+   227
   ],
   [
    "google",
-   51
+   52
   ],
   [
    "github.com",
-   25
+   26
   ],
   [
    "scholar.google.com",
@@ -443,7 +448,7 @@
    3
   ],
   [
-   "ig",
+   "chatgpt.com",
    3
   ]
  ]
