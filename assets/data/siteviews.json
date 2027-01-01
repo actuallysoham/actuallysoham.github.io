@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31T17:08:53Z",
+ "updated": "2027-01-01T17:20:12Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 627,
-   "visitors": 268
+   "views": 644,
+   "visitors": 282
   },
   "d30": {
-   "views": 627,
-   "visitors": 268
+   "views": 644,
+   "visitors": 282
   },
   "d7": {
-   "views": 123,
-   "visitors": 81
+   "views": 133,
+   "visitors": 88
   }
  },
  "daily": [
@@ -153,22 +153,27 @@
   ],
   [
    "2026-12-31",
-   0,
-   0
+   11,
+   9
+  ],
+  [
+   "2027-01-01",
+   6,
+   6
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   110,
-   308
+   115,
+   316
   ],
   [
    "FR",
    "France",
-   26,
-   26
+   29,
+   29
   ],
   [
    "IN",
@@ -185,14 +190,14 @@
   [
    "HK",
    "Hong Kong",
-   16,
-   16
+   17,
+   17
   ],
   [
    "CN",
    "China",
-   15,
-   14
+   16,
+   15
   ],
   [
    "DE",
@@ -203,8 +208,8 @@
   [
    "GB",
    "United Kingdom",
-   9,
-   9
+   13,
+   13
   ],
   [
    "BR",
@@ -390,11 +395,11 @@
  "pages": [
   [
    "/",
-   349
+   364
   ],
   [
    "/research",
-   53
+   54
   ],
   [
    "/people",
@@ -432,19 +437,19 @@
  "sources": [
   [
    "(direct)",
-   238
+   251
   ],
   [
    "google",
-   53
+   54
   ],
   [
    "github.com",
-   27
+   28
   ],
   [
    "scholar.google.com",
-   7
+   8
   ],
   [
    "cn.bing.com",
