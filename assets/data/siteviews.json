@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T17:20:12Z",
+ "updated": "2027-01-02T16:13:45Z",
  "since": "2026-12-04",
  "totals": {
   "all": {
-   "views": 644,
-   "visitors": 282
+   "views": 657,
+   "visitors": 294
   },
   "d30": {
-   "views": 644,
-   "visitors": 282
+   "views": 657,
+   "visitors": 294
   },
   "d7": {
-   "views": 133,
-   "visitors": 88
+   "views": 125,
+   "visitors": 93
   }
  },
  "daily": [
@@ -158,28 +158,39 @@
   ],
   [
    "2027-01-01",
-   6,
-   6
+   19,
+   18
+  ],
+  [
+   "2027-01-02",
+   0,
+   0
   ]
  ],
  "countries": [
   [
    "US",
    "United States",
-   115,
-   316
+   120,
+   322
   ],
   [
    "FR",
    "France",
-   29,
-   29
+   30,
+   30
   ],
   [
    "IN",
    "India",
-   22,
-   159
+   24,
+   161
+  ],
+  [
+   "HK",
+   "Hong Kong",
+   18,
+   18
   ],
   [
    "SG",
@@ -188,15 +199,15 @@
    18
   ],
   [
-   "HK",
-   "Hong Kong",
-   17,
-   17
-  ],
-  [
    "CN",
    "China",
    16,
+   15
+  ],
+  [
+   "GB",
+   "United Kingdom",
+   15,
    15
   ],
   [
@@ -204,12 +215,6 @@
    "Germany",
    14,
    20
-  ],
-  [
-   "GB",
-   "United Kingdom",
-   13,
-   13
   ],
   [
    "BR",
@@ -338,6 +343,12 @@
    1
   ],
   [
+   "PE",
+   "Peru",
+   1,
+   1
+  ],
+  [
    "PH",
    "Philippines",
    1,
@@ -395,7 +406,7 @@
  "pages": [
   [
    "/",
-   364
+   375
   ],
   [
    "/research",
@@ -403,7 +414,7 @@
   ],
   [
    "/people",
-   48
+   49
   ],
   [
    "/blog",
@@ -437,11 +448,11 @@
  "sources": [
   [
    "(direct)",
-   251
+   262
   ],
   [
    "google",
-   54
+   56
   ],
   [
    "github.com",
